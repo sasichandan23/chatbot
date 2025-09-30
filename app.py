@@ -5,8 +5,7 @@ from openai import OpenAI
 app = Flask(__name__)
 
 # Initialize OpenAI client using environment variable
-client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
-
+client = OpenAI(api_key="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")
 # Store conversation history in memory (simple version)
 conversation_history = []
 
